@@ -1,0 +1,14 @@
+{
+  "appId": "pe.protocolosidie.app",
+  "appName": "Protocolo Analisis",
+  "webDir": "dist",
+  "server": {
+    "url": "https://protocoloanalisis.protocolosidie.pe",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": false,
+    "webContentsDebuggingEnabled": true
+  }
+}
