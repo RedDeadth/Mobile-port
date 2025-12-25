@@ -11,6 +11,55 @@ Esta app móvil es un wrapper nativo que carga el sitio web [protocoloanalisis.p
 - ✅ Manejo nativo del botón atrás
 - ✅ Soporte para notch/status bar
 
+## Requisitos
+
+- Node.js 18+
+- Android Studio
+- JDK 17+
+
+## Instalación y Compilación
+
+### 1. Instalar dependencias
+
+```bash
+npm install
+```
+
+### 2. Sincronizar Capacitor con Android
+
+```bash
+npx cap sync android
+```
+
+### 3. Compilar APK Debug
+
+```bash
+cd android
+./gradlew assembleDebug
+```
+
+El APK se generará en:
+```
+android/app/build/outputs/apk/debug/app-debug.apk
+```
+
+### 4. Compilar APK Release (Producción)
+
+```bash
+cd android
+./gradlew assembleRelease
+```
+
+## Desarrollo
+
+```bash
+# Abrir proyecto en Android Studio
+npx cap open android
+
+# Sincronizar cambios después de modificar capacitor.config.json
+npx cap sync android
+```
+
 ## Estructura del Proyecto
 
 ```
@@ -33,30 +82,6 @@ La app carga la URL configurada en `capacitor.config.json`:
   }
 }
 ```
-
-## Requisitos
-
-- Node.js 18+
-- Android Studio
-- JDK 17+
-
-## Desarrollo
-
-```bash
-# Instalar dependencias
-npm install
-
-# Abrir en Android Studio
-npx cap open android
-
-# Sincronizar cambios
-npx cap sync android
-```
-
-## Build APK
-
-1. Abrir el proyecto en Android Studio
-2. Build > Build Bundle(s) / APK(s) > Build APK(s)
 
 ## Tecnologías
 
